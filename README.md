@@ -11,10 +11,11 @@ Sono uno studente di Informatica e aspirante Java Backend Developer.
 - MySQL
 - Python
 - HTML & CSS
+- Spring Boot
 
 ## 📚 Attualmente sto imparando
 
-- Spring Boot
+
 
 ## 🎯 Obiettivo
 
