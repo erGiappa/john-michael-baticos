@@ -1,23 +1,32 @@
-# john-michael-baticos
-My GitHub profile
+# Hi there! I'm John Michael Baticos 👋
 
-# Ciao! 👋
+I am a **Computer Science Student** and **Java Backend Developer** based in Rome, Italy. I focus on building robust, scalable backend services, designing efficient relational databases, and integrating modern technologies.
 
-Sono uno studente di Informatica e aspirante Java Backend Developer.
+---
 
-## 💾 Tecnologie
+### 💻 Tech Stack & Tools
 
-- Java
-- MySQL
-- Python
-- HTML & CSS
-- Spring Boot
+*   **Languages:** Java (Core, OOP, Advanced), SQL, Python
+*   **Frameworks & Libraries:** Spring Boot, Spring Web, JDBC, Hibernate/JPA
+*   **Databases:** MySQL, PostgreSQL
+*   **DevOps & Version Control:** Git, GitHub, Maven
+*   **Web Technologies:** HTML5, CSS3, JavaScript, RESTful APIs
 
-## 📚 Attualmente sto imparando
+---
 
+### 📚 Current Focus & Continuous Learning
 
+*   **Academic Path:** Computer Science Degree at Sapienza University of Rome.
+*   **Specialized Reskilling:** Currently fast-tracking my skills through an intensive, full-time **Java Backend & Agentic AI** bootcamp powered by Manpower and Everest Innovation (October - December 2026).
+*   **Next Frontiers:** Deepening my knowledge in **Large Language Models (LLMs) integration**, RAG (Retrieval-Augmented Generation), Function Calling, and building autonomous Java Agents.
 
-## 🎯 Obiettivo
+---
 
-Crescere come Java Backend Developer attraverso lo studio e la
-realizzazione di progetti pratici.
+### 🎯 Professional Objective
+
+My goal is to join an innovative development team as a **Junior Java Backend Developer** where I can contribute to complex software architectures, optimize backend logic, and grow under senior mentorship. 
+
+📫 **How to reach me:** 
+email: baticosjohnmichael@gmail.com
+linkedin: https://www.linkedin.com/in/john-michael-baticos-1b26a6431/
+                        
