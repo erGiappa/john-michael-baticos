@@ -16,7 +16,7 @@ I am a **Computer Science Student** and **Java Backend Developer** based in Rome
 
 ### 📚 Current Focus & Continuous Learning
 
-*   **Academic Path:** Computer Science Degree at Sapienza University of Rome.
+*   **Academic Path:** Currently pursuing a Bachelor's Degree in Computer Science at **Sapienza University of Rome**.
 *   **Specialized Reskilling:** Currently fast-tracking my skills through an intensive, full-time **Java Backend & Agentic AI** bootcamp powered by Manpower and Everest Innovation (October - December 2026).
 *   **Next Frontiers:** Deepening my knowledge in **Large Language Models (LLMs) integration**, RAG (Retrieval-Augmented Generation), Function Calling, and building autonomous Java Agents.
 
