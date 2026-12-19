@@ -1,24 +1,24 @@
 # Hi there! I'm John Michael Baticos 👋
 
-I am a **Computer Science Student** and **Java Backend Developer** based in Rome, Italy. I focus on building robust, scalable backend services, designing efficient relational databases, and integrating modern technologies.
+I am a **Computer Science Student** and **Java Backend Developer** based in Rome, Italy. I focus on building robust, scalable backend architectures, designing relational databases, and integrating Agentic AI solutions into modern web applications.
 
 ---
 
 ### 💻 Tech Stack & Tools
 
-*   **Languages:** Java (Core, OOP, Advanced), SQL, Python
-*   **Frameworks & Libraries:** Spring Boot, Spring Web, JDBC, Hibernate/JPA
-*   **Databases:** MySQL, PostgreSQL
-*   **DevOps & Version Control:** Git, GitHub, Maven
-*   **Web Technologies:** HTML5, CSS3, JavaScript, RESTful APIs
+*   **Languages:** Java (Core, OOP, Stream API), SQL, Python, JavaScript (ES6+), TypeScript
+*   **Backend & Frameworks:** Spring Boot, Spring Web, Spring Data JPA, Hibernate, JDBC, Node.js
+*   **Frontend:** React, Vite, HTML5, CSS3
+*   **Databases & Migrations::** PostgreSQL, MySQL, Flyway
+*   **DevOps & Tools:** Docker, Docker Compose, Nginx, Git, GitHub, Maven, JUnit 5, Mockito
+*   **AI & Agentic Workflows::** LLMs Integration, RAG (Retrieval-Augmented Generation), Function Calling, Pattern ReAct
 
 ---
 
 ### 📚 Current Focus & Continuous Learning
 
 *   **Academic Path:** Currently pursuing a Bachelor's Degree in Computer Science at **Sapienza University of Rome**.
-*   **Specialized Reskilling:** Currently fast-tracking my skills through an intensive, full-time **Java Backend & Agentic AI** bootcamp powered by Manpower and Everest Innovation (October - December 2026).
-*   **Next Frontiers:** Deepening my knowledge in **Large Language Models (LLMs) integration**, RAG (Retrieval-Augmented Generation), Function Calling, and building autonomous Java Agents.
+*   **Specialized Training:** Completed an intensive, full-time 248-hour Java Backend & Agentic AI Bootcamp promoted by Manpower (October – December 2026).
 
 ---
 
